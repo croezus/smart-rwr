@@ -1,0 +1,10 @@
+bin/
+obj/
+dist/
+*.zip
+*.dll
+*.pdb
+*.mdb
+.vs/
+.claude/
+CLAUDE.md
